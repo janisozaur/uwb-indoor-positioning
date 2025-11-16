@@ -8,6 +8,7 @@ plugins {
     alias(libs.plugins.jetbrains.kotlin.plugin.serialization)
     // For the Maps API key
     alias(libs.plugins.google.android.libraries.mapsplatform.secrets.gradle.plugin)
+    alias(libs.plugins.compose.compiler)
 }
 
 android {
